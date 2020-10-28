@@ -5,7 +5,9 @@ password: robotseverywhere for ubiquity**** ssid
 ```
 password: ubuntu
 
-`$ pifi ssid pw`
+```bash
+pifi add ssid pw
+```
 
 Reboot
 ```bash
