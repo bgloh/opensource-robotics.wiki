@@ -1,10 +1,9 @@
-# How to  Set ROS MASTER ON OTHER MACHINE 
+### How to  Set ROS MASTER ON OTHER MACHINE 
 
 Below changes are needed on slave device which is generally Raspberry pi
-For permanent change, add the following commands to .bashrc
+For permanent change, add the following commands to `.bashrc`
 
-- Raspberry PI (SLAVE)
-- Below modification is done on SLAVE !!
+- Raspberry PI (SLAVE), Below modification is done on SLAVE !!
 
 ```bash
 hostname -I  # check your pi(SLAVE)'s ip address
@@ -15,12 +14,10 @@ hostname -I  # check your pi(SLAVE)'s ip address
 export ROS_MASTER_URI=http://192.168.1.185:11311
 ```
 
-
 - ADD this raspberry pi(SLAVE) ip
 ```bash
 export ROS_IP=192.168.0.34
 ```
-
 
 - ADD YOUR DESKTOP(MASTER)'S ip to pi(SLAVE)'s hosts file
 ```bash
