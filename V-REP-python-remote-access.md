@@ -15,6 +15,20 @@
 
 3. Write a  Python code :  `bubbleRob_control_synchronous.py`
 
+
+4 Copy necessary files : 
+- Create a working directory (myFolder)
+- Navigate to your V-REP installation folder
+- Navigate into the `programming/remoteApiBindings/python/python`
+- Copy all the .py files into your working folder
+- Navigate `programming/remoteApiBindings/lib/lib/Windows/64Bit`
+- Copy `remoteApi.dll` file to your working directory
+
+5 Open `bubbleRob` scene on `VREP` and RUN
+
+6 Open terminal on Windows and type `$ python  bubbleRob_control_synchronous.py` on your terminal and run.
+
+
 ```python
 # bubbleRob_control_synchronous.py
 #Import Libraries:
