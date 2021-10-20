@@ -4,7 +4,7 @@
 #### 2. ssh
 WIFI 📶  가 연결되면 <br>
 `windows power shell`에서 아래 명령어를 실행하고 비밀번호 🔑  를 요청하면 **`ubuntu`** 를 입력한다.<br>
-`$ ssh ubuntu@10.42.1` <br>
+`ssh ubuntu@10.42.1` <br>
 
 #### 3. WIFI 연결방법(인터넷)
 - `pifi` [pifi 파이썬 모듈]( https://github.com/rohbotics/pifi)을 사용한다. <br>
