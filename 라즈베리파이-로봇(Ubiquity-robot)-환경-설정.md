@@ -21,7 +21,7 @@ ssh ubuntu@ubiquityrobot.local
 ``` bash
 pip install pymata
 ```
-#### 4 WIFI 삭제 및 AP에 재연결
+#### 4. WIFI 삭제 및 AP에 재연결
 - 파이썬 모듈 다운로드가 끝났으면 아래 명령어를 이용하여 인터넷 연결을 제거하고 
 ```bash
 sudo pifi remove SSID
