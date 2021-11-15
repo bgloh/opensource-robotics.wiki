@@ -29,6 +29,9 @@ sudo reboot
 ```
 **`1번 & 2번`** 방법에 따라 로봇 엑세스포인트(AP)에 연결한 후 **`ssh`** 를 이용하여 로봇에 다시 접속한다.
 
+### FAQ
+- `Host key verification failure` ==>  `$ ssh-keygen -R 10.42.1`
+
 
 
 
