@@ -25,7 +25,7 @@ pip install pymata
 - 파이썬 모듈 다운로드가 끝났으면 아래 명령어를 이용하여 인터넷 연결을 제거하고 
 ```bash
 sudo pifi remove SSID
-sudo reboot
+sudo reboot now
 ```
 **`1번 & 2번`** 방법에 따라 로봇 엑세스포인트(AP)에 연결한 후 **`ssh`** 를 이용하여 로봇에 다시 접속한다.
 
